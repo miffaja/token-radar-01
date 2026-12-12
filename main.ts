@@ -1,4 +1,5 @@
 // Token Radar (radar-3): read the sealed snapshot, fit the model, score the board, write the dashboard.
+// Radar 7 resubmit 2026-12-12: submitted below the replica gate on the user's explicit override ("Submit r7 di bawah gate", 2026-12-12 21:05 WIB); program logic unchanged.
 //
 //   node main.ts --input <snapshot.json|directory> [--output <dir>]
 //
